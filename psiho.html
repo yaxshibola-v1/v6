@@ -1,0 +1,1811 @@
+<!DOCTYPE html>
+<html lang="uz" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umumiy Psixologiya — DAK Interaktiv Test</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        platinum: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            200: '#e2e8f0',
+                            300: '#cbd5e1',
+                            400: '#94a3b8',
+                            500: '#64748b',
+                            600: '#475569',
+                            700: '#334155',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        },
+                        brand: {
+                            50: '#f4f4f5',
+                            100: '#e4e4e7',
+                            200: '#d4d4d8',
+                            300: '#a1a1aa',
+                            500: '#71717a',
+                            600: '#52525b',
+                            700: '#3f3f46',
+                            800: '#27272a',
+                            900: '#18181b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts & FontAwesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 40%, #94a3b8 100%);
+        }
+        .dark body {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #020617 100%);
+        }
+        /* Custom scrollbar matching premium metallic style */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(148, 163, 184, 0.4);
+            border-radius: 10px;
+        }
+        .dark .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(71, 85, 105, 0.6);
+        }
+        /* Discrete repeating diagonal watermark */
+        .watermark-bg {
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='250' height='250' viewBox='0 0 250 250'><text fill='rgba(100, 116, 139, 0.04)' font-size='12' font-family='sans-serif' x='20' y='120' transform='rotate(-30 20 120)'>@yomonboIa | @yovvoyiroq</text></svg>");
+        }
+        .dark .watermark-bg {
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='250' height='250' viewBox='0 0 250 250'><text fill='rgba(255, 255, 255, 0.02)' font-size='12' font-family='sans-serif' x='20' y='120' transform='rotate(-30 20 120)'>@yomonboIa | @yovvoyiroq</text></svg>");
+        }
+        /* Glassmorphism Classes */
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.35);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.06);
+        }
+        .dark .glass-panel {
+            background: rgba(15, 23, 42, 0.45);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.45);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .dark .glass-card {
+            background: rgba(30, 41, 59, 0.35);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .glass-button-active {
+            background: rgba(255, 255, 255, 0.8);
+            border-color: rgba(255, 255, 255, 0.5);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        .dark .glass-button-active {
+            background: rgba(15, 23, 42, 0.7);
+            border-color: rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="min-h-full flex flex-col watermark-bg transition-colors duration-500">
+
+    <!-- TOP HEADER NAVIGATION (iOS Metallic Style) -->
+    <header class="sticky top-0 z-40 bg-white/40 dark:bg-slate-950/40 backdrop-blur-md border-b border-white/20 dark:border-slate-800/50 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+            
+            <!-- Logo & Brand Name -->
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-slate-400/20 dark:bg-slate-800/40 rounded-xl flex items-center justify-center border border-white/30 dark:border-slate-700/50 text-slate-700 dark:text-slate-300 shadow-inner">
+                    <i class="fa-solid fa-brain text-lg animate-pulse"></i>
+                </div>
+                <div>
+                    <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-slate-800 dark:text-white leading-tight">Umumiy Psixologiya</h1>
+                    <p class="text-[10px] sm:text-xs font-semibold text-slate-500 dark:text-slate-400">DAK Yakuniy Test • 100 ta Savol</p>
+                </div>
+            </div>
+
+            <!-- Premium Navigation Actions -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <!-- Clickable Admin Profil Button -->
+                <a href="https://t.me/yomonboIa" target="_blank" class="hidden md:flex items-center gap-2 px-3 py-1.5 bg-white/30 dark:bg-slate-900/30 border border-white/20 dark:border-slate-800/40 hover:bg-white/60 dark:hover:bg-slate-800/60 rounded-xl text-xs font-bold text-slate-600 dark:text-slate-300 transition-all cursor-pointer">
+                    <i class="fa-solid fa-user-shield text-slate-500 dark:text-slate-400"></i>
+                    <span>Admin: <span class="font-extrabold text-slate-800 dark:text-white">@yomonboIa</span></span>
+                </a>
+
+                <!-- Telegram Channel Link button -->
+                <a href="https://t.me/yovvoyiroq" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 bg-slate-800 hover:bg-slate-900 dark:bg-slate-200 dark:hover:bg-white text-white dark:text-slate-900 rounded-xl text-xs sm:text-sm font-bold shadow-sm transition-all active:scale-95">
+                    <i class="fa-brands fa-telegram text-base"></i>
+                    <span>Kanalimiz <span class="hidden sm:inline">@yovvoyiroq</span></span>
+                </a>
+
+                <!-- Theme Toggle -->
+                <button id="themeToggleBtn" onclick="toggleTheme()" class="w-9 h-9 flex items-center justify-center bg-white/30 dark:bg-slate-900/30 border border-white/20 dark:border-slate-800/40 hover:bg-white/60 dark:hover:bg-slate-800/60 rounded-xl text-slate-600 dark:text-slate-300 transition-all active:scale-90">
+                    <i id="themeIcon" class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- FLOATING CORNER CONTACT BADGE (ADMIN PROFIL) -->
+    <div class="fixed bottom-4 right-4 z-50 opacity-75 hover:opacity-100 transition-all">
+        <a href="https://t.me/yomonboIa" target="_blank" class="glass-panel px-4 py-2.5 rounded-full text-xs font-bold text-slate-700 dark:text-slate-300 flex items-center gap-2 shadow-lg border border-white/30 hover:border-slate-400 dark:hover:border-slate-500 transition-all">
+            <span class="w-2 h-2 rounded-full bg-slate-500 animate-ping"></span>
+            <span>Admin: @yomonboIa</span>
+        </a>
+    </div>
+
+    <!-- MAIN INTERACTIVE APP CONTAINER -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col lg:flex-row gap-6 relative">
+
+        <!-- LEFT SIDEBAR: DASHBOARD, TIMER & NAVIGATION -->
+        <section class="w-full lg:w-80 flex flex-col gap-5 shrink-0">
+            
+            <!-- PROGRESS & STATISTICS CARD -->
+            <div class="glass-panel rounded-3xl p-5 transition-all">
+                <h2 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3.5 flex items-center justify-between">
+                    <span>O'zlashtirish statistikasi</span>
+                    <i class="fa-solid fa-chart-line text-slate-400"></i>
+                </h2>
+                
+                <div class="grid grid-cols-2 gap-3 mb-4">
+                    <div class="bg-white/20 dark:bg-slate-900/30 p-3 rounded-2xl border border-white/10 dark:border-slate-800/30 text-center">
+                        <p class="text-[10px] text-slate-500 dark:text-slate-400 font-bold uppercase">To'g'ri</p>
+                        <p id="correctCountText" class="text-xl font-extrabold text-emerald-500">0</p>
+                    </div>
+                    <div class="bg-white/20 dark:bg-slate-900/30 p-3 rounded-2xl border border-white/10 dark:border-slate-800/30 text-center">
+                        <p class="text-[10px] text-slate-500 dark:text-slate-400 font-bold uppercase">Noto'g'ri</p>
+                        <p id="wrongCountText" class="text-xl font-extrabold text-rose-500">0</p>
+                    </div>
+                </div>
+
+                <!-- Custom Progress Bar -->
+                <div>
+                    <div class="flex justify-between text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">
+                        <span>O'zlashtirish darajasi:</span>
+                        <span id="progressBarPercentage">0%</span>
+                    </div>
+                    <div class="w-full h-3 bg-slate-200/50 dark:bg-slate-800/50 rounded-full overflow-hidden border border-white/20">
+                        <div id="progressBarFill" class="h-full bg-slate-700 dark:bg-slate-300 rounded-full transition-all duration-500" style="width: 0%"></div>
+                    </div>
+                    <div class="flex justify-between text-[11px] text-slate-500 dark:text-slate-400 font-semibold mt-2.5">
+                        <span id="answeredRatioText">Yechildi: 0 / 100</span>
+                        <span id="bookmarkCountText">Yodda: 0</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONTROLS & SETTINGS -->
+            <div class="glass-panel rounded-3xl p-5 transition-all flex flex-col gap-4">
+                <h2 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 flex items-center justify-between">
+                    <span>Sozlamalar</span>
+                    <i class="fa-solid fa-sliders text-slate-400"></i>
+                </h2>
+
+                <!-- Mode Switcher (Study vs Exam) -->
+                <div class="flex bg-slate-200/50 dark:bg-slate-900/50 p-1 rounded-2xl border border-white/10">
+                    <button id="modeStudyBtn" onclick="changeQuizMode('study')" class="flex-1 py-2 text-xs font-bold rounded-xl transition-all bg-white dark:bg-slate-800 text-slate-800 dark:text-white shadow-sm">
+                        O'rganish
+                    </button>
+                    <button id="modeExamBtn" onclick="changeQuizMode('exam')" class="flex-1 py-2 text-xs font-bold rounded-xl transition-all text-slate-500 dark:text-slate-400">
+                        Imtihon
+                    </button>
+                </div>
+
+                <!-- Exam Timer Container -->
+                <div id="examTimerContainer" class="hidden animate-fade-in">
+                    <div class="bg-rose-50/50 dark:bg-rose-950/20 border border-rose-200/30 dark:border-rose-900/30 rounded-2xl p-3.5 flex items-center justify-between text-rose-700 dark:text-rose-400">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-hourglass-half animate-spin text-sm"></i>
+                            <span class="text-xs font-bold">Imtihon vaqti:</span>
+                        </div>
+                        <span id="examTimerText" class="font-mono text-sm font-extrabold">60:00</span>
+                    </div>
+                </div>
+
+                <!-- Category Filter -->
+                <div>
+                    <label class="block text-[10px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">Mavzu filteri:</label>
+                    <select id="categoryFilter" onchange="filterQuestions()" class="w-full bg-white/30 dark:bg-slate-900/30 border border-white/20 dark:border-slate-800/50 rounded-xl p-2.5 text-xs font-bold focus:ring-2 focus:ring-slate-400 focus:outline-none text-slate-700 dark:text-slate-300">
+                        <option value="all">Barcha mavzular (100 ta test)</option>
+                        <option value="intro">Psixologiya predmeti va metodlari</option>
+                        <option value="cognitive">Bilish jarayonlari (Sezgi, Idrok, Diqqat, Xotira, Tafakkur)</option>
+                        <option value="personality">Iroda, Hissiyot, Shaxs va Temperament</option>
+                        <option value="development">Yosh va pedagogik psixologiya</option>
+                        <option value="bookmarked">Yodda saqlanganlar (★)</option>
+                    </select>
+                </div>
+
+                <!-- Search input -->
+                <div>
+                    <label class="block text-[10px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">Savollardan qidirish:</label>
+                    <div class="relative">
+                        <input id="searchInput" oninput="filterQuestions()" type="text" placeholder="Kalit so'zni kiriting..." class="w-full bg-white/30 dark:bg-slate-900/30 border border-white/20 dark:border-slate-800/50 rounded-xl pl-9 pr-4 py-2.5 text-xs font-bold focus:ring-2 focus:ring-slate-400 focus:outline-none text-slate-700 dark:text-slate-300">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3.5 text-[11px] text-slate-400"></i>
+                    </div>
+                </div>
+
+                <!-- Quick Buttons -->
+                <div class="grid grid-cols-2 gap-2">
+                    <button onclick="shuffleCurrentQuestions()" class="p-2.5 bg-white/30 hover:bg-white/60 dark:bg-slate-900/30 dark:hover:bg-slate-800/60 border border-white/20 dark:border-slate-800/50 text-slate-700 dark:text-slate-300 font-bold text-xs rounded-xl flex items-center justify-center gap-1.5 transition-all">
+                        <i class="fa-solid fa-shuffle text-[10px]"></i>
+                        Aralashtirish
+                    </button>
+                    <button onclick="resetQuizState()" class="p-2.5 bg-rose-500/10 hover:bg-rose-500/20 text-rose-600 dark:text-rose-400 border border-rose-500/20 font-bold text-xs rounded-xl flex items-center justify-center gap-1.5 transition-all">
+                        <i class="fa-solid fa-arrow-rotate-left text-[10px]"></i>
+                        Tozalash
+                    </button>
+                </div>
+            </div>
+
+            <!-- SAVOLLAR GRID HARITASI -->
+            <div class="glass-panel rounded-3xl p-5 transition-all flex flex-col flex-1 min-h-[250px] lg:max-h-[380px]">
+                <h2 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3 flex items-center justify-between">
+                    <span>Savollar xaritasi</span>
+                    <span id="filteredCountBadge" class="text-xs bg-white/30 dark:bg-slate-900/30 px-2 py-0.5 rounded-full font-extrabold text-slate-600 dark:text-slate-300">100/100</span>
+                </h2>
+                
+                <div class="flex flex-wrap gap-2 text-[10px] text-slate-500 dark:text-slate-400 font-bold mb-3">
+                    <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 bg-white/50 dark:bg-slate-800 rounded"></span> Ochiq</span>
+                    <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 bg-emerald-500 rounded"></span> To'g'ri</span>
+                    <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 bg-rose-500 rounded"></span> Xato</span>
+                    <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 bg-yellow-500 rounded"></span> Yechilgan</span>
+                </div>
+
+                <div id="questionsMapContainer" class="grid grid-cols-5 sm:grid-cols-10 lg:grid-cols-5 gap-1.5 overflow-y-auto flex-1 pr-1 custom-scrollbar">
+                    <!-- Dynamic question map buttons -->
+                </div>
+            </div>
+
+        </section>
+
+        <!-- RIGHT SIDE: ACTIVE TEST WORKPLACE -->
+        <section class="flex-1 flex flex-col gap-5">
+            
+            <!-- MAIN ACTIVE TEST CARD -->
+            <div class="glass-panel rounded-[32px] p-6 sm:p-8 transition-all flex flex-col gap-6 relative overflow-hidden">
+                
+                <!-- Suv belgisi fon effekti -->
+                <div class="absolute inset-0 watermark-bg opacity-[0.07] pointer-events-none"></div>
+
+                <!-- Sarlavha paneli -->
+                <div class="flex items-center justify-between gap-3 z-10">
+                    <div class="flex items-center gap-2">
+                        <span id="questionIndexBadge" class="px-3.5 py-1 bg-slate-800 dark:bg-slate-200 text-white dark:text-slate-900 text-xs font-extrabold rounded-full">SAVOL 1</span>
+                        <span id="questionSourceBadge" class="px-3.5 py-1 bg-white/30 dark:bg-slate-900/30 text-slate-600 dark:text-slate-400 text-xs font-bold rounded-full max-w-[150px] sm:max-w-[300px] truncate border border-white/10">Metodlar</span>
+                    </div>
+                    <button id="bookmarkBtn" onclick="toggleBookmarkActiveQuestion()" class="w-10 h-10 flex items-center justify-center rounded-2xl hover:bg-white/40 dark:hover:bg-slate-800/40 text-slate-400 dark:text-slate-500 transition-all active:scale-90">
+                        <i class="fa-solid fa-star text-lg"></i>
+                    </button>
+                </div>
+
+                <!-- Savol matni -->
+                <div class="z-10">
+                    <h3 id="questionTextDisplay" class="text-base sm:text-lg font-extrabold text-slate-800 dark:text-white leading-relaxed bg-white/20 dark:bg-slate-900/20 p-4 rounded-2xl border border-white/20 dark:border-slate-800/50">
+                        Psixologiya fani nimani о‘rganadi?
+                    </h3>
+                </div>
+
+                <!-- Variantlar ro'yxati -->
+                <div id="optionsListContainer" class="flex flex-col gap-3.5 z-10">
+                    <!-- Shuffled options are generated here -->
+                </div>
+
+                <!-- Navigatsiya paneli -->
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-white/10 dark:border-slate-800/50 pt-5 mt-4 z-10">
+                    <div class="flex gap-2 w-full sm:w-auto">
+                        <button id="prevBtn" onclick="navigateToQuestion(-1)" class="flex-1 sm:flex-initial px-5 py-3 border border-white/20 dark:border-slate-800/50 rounded-xl hover:bg-white/40 dark:hover:bg-slate-850/50 font-bold text-xs flex items-center justify-center gap-1.5 transition-all">
+                            <i class="fa-solid fa-arrow-left"></i> Oldingisi
+                        </button>
+                        <button id="nextBtn" onclick="navigateToQuestion(1)" class="flex-1 sm:flex-initial px-5 py-3 bg-white/40 dark:bg-slate-800/40 hover:bg-white/60 dark:hover:bg-slate-700/40 text-slate-800 dark:text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-all">
+                            Keyingisi <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Imtihonni topshirish tugmasi -->
+                    <div class="w-full sm:w-auto flex gap-2 justify-end">
+                        <button id="examSubmitBtn" onclick="finishExamPrompt()" class="hidden w-full sm:w-auto px-6 py-3 bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-xs rounded-xl flex items-center justify-center gap-1.5 shadow-sm transition-all animate-pulse">
+                            <i class="fa-solid fa-square-check"></i> Imtihonni yakunlash
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- JAVOB MANBASI (FAQAT O'RGANISH REJIMIDA KO'RINADI) -->
+            <div id="explanationCard" class="bg-white/20 dark:bg-slate-900/10 border border-white/20 dark:border-slate-800/30 rounded-[32px] p-6 sm:p-8 shadow-sm transition-all flex flex-col gap-3 animate-fade-in">
+                <div class="flex items-center gap-2 text-slate-700 dark:text-slate-300">
+                    <i class="fa-solid fa-circle-info text-base"></i>
+                    <h4 class="text-xs sm:text-sm font-extrabold uppercase tracking-wider">Tasdiqlangan To'g'ri Javob</h4>
+                </div>
+                <div class="bg-white/30 dark:bg-slate-900/40 rounded-2xl p-4 border border-white/20 dark:border-slate-800/50">
+                    <p id="explanationTextDisplay" class="text-xs sm:text-sm font-bold italic text-slate-700 dark:text-slate-300 leading-relaxed">
+                        ...
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- IMTIHON NATIJALARI MODAL OYNASI -->
+    <div id="examResultModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="glass-panel border border-white/30 rounded-[32px] max-w-lg w-full overflow-hidden shadow-2xl animate-scale-up">
+            
+            <div class="p-6 sm:p-8 flex flex-col items-center text-center border-b border-white/10">
+                <div class="w-16 h-16 bg-white/20 text-slate-800 dark:text-white border border-white/30 rounded-full flex items-center justify-center text-2xl mb-4">
+                    <i class="fa-solid fa-award animate-bounce"></i>
+                </div>
+                <h3 class="text-xl font-black text-slate-900 dark:text-white">Imtihon Yakunlandi!</h3>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 font-semibold">Umumiy psixologiya fanidan o'zlashtirish ko'rsatkichlaringiz.</p>
+
+                <!-- Detailed statistics -->
+                <div class="my-6 grid grid-cols-3 gap-4 w-full">
+                    <div class="bg-white/20 dark:bg-slate-900/30 p-3 rounded-2xl text-center border border-white/10">
+                        <p class="text-[9px] font-extrabold text-slate-500 dark:text-slate-400 uppercase">Yechildi</p>
+                        <p id="modalTotalAnswered" class="text-base font-black text-slate-800 dark:text-white">0</p>
+                    </div>
+                    <div class="bg-emerald-500/10 p-3 rounded-2xl text-center border border-emerald-500/20">
+                        <p class="text-[9px] font-extrabold text-emerald-500 uppercase">To'g'ri</p>
+                        <p id="modalCorrect" class="text-base font-black text-emerald-600 dark:text-emerald-400">0</p>
+                    </div>
+                    <div class="bg-rose-500/10 p-3 rounded-2xl text-center border border-rose-500/20">
+                        <p class="text-[9px] font-extrabold text-rose-500 uppercase">Noto'g'ri</p>
+                        <p id="modalIncorrect" class="text-base font-black text-rose-600 dark:text-rose-400">0</p>
+                    </div>
+                </div>
+
+                <!-- Percent Bar -->
+                <div class="w-full bg-slate-200/50 dark:bg-slate-800/50 rounded-full h-4 mb-2 overflow-hidden border border-white/10">
+                    <div id="modalPercentBar" class="h-full bg-slate-700 dark:bg-slate-300 rounded-full" style="width: 0%"></div>
+                </div>
+                <p id="modalPercentText" class="text-sm font-black text-slate-800 dark:text-white">To'g'ri javob ko'rsatkichi: 0%</p>
+                <p id="modalGradeText" class="text-xs font-bold text-slate-500 dark:text-slate-400 mt-2 px-3"></p>
+            </div>
+
+            <div class="p-4 bg-white/20 dark:bg-slate-950/40 flex flex-col gap-2">
+                <button onclick="reviewExamAnswers()" class="w-full py-3 bg-slate-800 hover:bg-slate-900 dark:bg-slate-200 dark:hover:bg-white text-white dark:text-slate-900 font-extrabold text-sm rounded-2xl transition-all shadow-sm">
+                    Xatolarni ko'rib chiqish (O'rganish rejimida)
+                </button>
+                <button onclick="closeModalAndReset()" class="w-full py-3 bg-white/40 hover:bg-white/60 dark:bg-slate-900/40 dark:hover:bg-slate-800/40 text-slate-800 dark:text-slate-300 border border-white/10 font-bold text-xs rounded-2xl transition-all">
+                    Imtihonni qayta boshlash
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CORE 100 GENERAL PSYCHOLOGY DATABASE -->
+    <script>
+        const rawQuestionsData = [
+            {
+                id: 1,
+                q: "Psixologiya fani nimani о‘rganadi?",
+                answer: "Psixik jarayonlar, dalillar va yuzaga kelish mexanizmlarini va ularning taraqqiyot qonunlarini",
+                options: [
+                    "Psixik jarayonlar, dalillar va yuzaga kelish mexanizmlarini va ularning taraqqiyot qonunlarini",
+                    "Xayvonot dunyosida psixika paydo bо‘lishining psixologik qonuniyatlarini",
+                    "Psixik faktlar va uning mexanizmlari, qonuniyatlari haqidagi fan",
+                    "Psixik hayotning filogenetik taraqqiyotini"
+                ],
+                cat: "intro"
+            },
+            {
+                id: 2,
+                q: "Psixologiya fan sohalarini tasniflab 3 guruhga ajratgan olim qaysi qatorda to’g’ri ko’rsatilgan?",
+                answer: "A.V.Petrovskiy",
+                options: ["A.V.Petrovskiy", "V.Karimova", "E.G’oziyev", "K.D.Ushiniskiy"],
+                cat: "intro"
+            },
+            {
+                id: 3,
+                q: "Qachon psixologiya fani falsafa fanidan mustaqil fan bо‘lib ajralib chiqdi?",
+                answer: "XIX asrda",
+                options: ["XIX asrda", "XX asr о‘rtasida", "XVII asr oxirida", "XX asr boshida"],
+                cat: "intro"
+            },
+            {
+                id: 4,
+                q: "Bilish jarayonlari qaysi qatorda tо‘g‘ri kо‘rsatilgan?",
+                answer: "Sezgi, idrok, xayol, xotira, tafakkur",
+                options: [
+                    "Sezgi, idrok, xayol, xotira, tafakkur",
+                    "Iroda, xissiyot, tafakkur, iroda, temperament",
+                    "Idrok, sezgi, qobiliyat, iroda, tafakkur",
+                    "Qobiliyat, nutq, xayol, idrok tafakkur"
+                ],
+                cat: "cognitive"
+            },
+            {
+                id: 5,
+                q: "“Dualizm” oqimining asoschisi qaysi qatorda to’g’ri ko’rsatilgan?",
+                answer: "Platon",
+                options: ["Platon", "Geraklit", "Demokrit", "Fales"],
+                cat: "intro"
+            },
+            {
+                id: 6,
+                q: "Jon о‘z mohiyatiga kо‘ra olovsimon uchqundan iboratligini ilgari surgan olim?",
+                answer: "Geraklit",
+                options: ["Geraklit", "Aflotun", "Demokrit", "Arastu"],
+                cat: "intro"
+            },
+            {
+                id: 7,
+                q: "......................Psixikaning eng yuksak darajasi bo’lib u, faqat insongagina xosdir?",
+                answer: "Ong",
+                options: ["Ong", "Psixika", "Ongsizlik", "Tafakkur"],
+                cat: "intro"
+            },
+            {
+                id: 8,
+                q: "Ong nima?",
+                answer: "Psixikaning eng yuksak darajasi bo’lib u faqat insongagina xosdir",
+                options: [
+                    "Psixikaning eng yuksak darajasi bo’lib u faqat insongagina xosdir",
+                    "Ong - ijtimoiy muhit mahsuli",
+                    "Ong - insonning о‘z oldiga aniq maqsad kо‘yib, faoliyat kо‘rsatishidir",
+                    "Ong - mehnat faoliyati jarayoni va natijasi"
+                ],
+                cat: "intro"
+            },
+            {
+                id: 9,
+                q: "Psixika nima?",
+                answer: "Yuksak darajada tashkil topgan materiyaning obyektiv voqelikni aks ettirishdan iborat",
+                options: [
+                    "Yuksak darajada tashkil topgan materiyaning obyektiv voqelikni aks ettirishdan iborat",
+                    "Psixika dunyoni umumlashtirib aks ettirish xususiyati",
+                    "Psixika bizning sezgilarimiz, fikr va mulohazalarimiz, kechinmalarimizdir",
+                    "Psixika narsa va xodisalarning muhim xususiyatidir"
+                ],
+                cat: "intro"
+            },
+            {
+                id: 10,
+                q: "Refleks nima?",
+                answer: "Organizmning tashqi muhit ta’siriga nerv tizimi orqali beradigan javob reaksiyasi",
+                options: [
+                    "Organizmning tashqi muhit ta’siriga nerv tizimi orqali beradigan javob reaksiyasi",
+                    "Bu insonga xos aks ettirish",
+                    "Tirik organizmning javob reaksiyasi",
+                    "Miyaning tashqi dunyoni ruhan qayta ishlashi"
+                ],
+                cat: "intro"
+            },
+            {
+                id: 11,
+                q: "Ong va faoliyat bir-biriga qarama-qarshi ham aynan bir narsa emas, ular bir butunlikni tashkil etadi. Bu qaysi tamoyil?",
+                answer: "Ong va faoliyat birligi",
+                options: ["Ong va faoliyat birligi", "Determinizm", "Ongni faoliyatda rivojlanishi", "Ong psixikada rivojlanishi"],
+                cat: "intro"
+            },
+            {
+                id: 12,
+                q: "Muloqot – bu...?",
+                answer: "Ikki yoki undan ortiq kishilar o’rtasidagi axborot ayirboshlash o’zaro ta'sir va bir-birini tushunishdan iborat jarayon",
+                options: [
+                    "Ikki yoki undan ortiq kishilar o’rtasidagi axborot ayirboshlash o’zaro ta'sir va bir-birini tushunishdan iborat jarayon",
+                    "Insonning amaliy va nazariy faoliyatini tashkil qilish usuli",
+                    "E’tiqod, dunyoqarash va ideallarning shakllanish jarayoni",
+                    "Bolalarda aqliy, axloqiy hislarning paydo bо‘lish jarayoni"
+                ],
+                cat: "intro"
+            },
+            {
+                id: 13,
+                q: "Monologik nutq nima?",
+                answer: "Bir kishining o’ziga yoki boshqalarga qaratilgan nutqidir",
+                options: [
+                    "Bir kishining o’ziga yoki boshqalarga qaratilgan nutqidir",
+                    "Bir necha suhbatdoshlar о‘rasidagi muloqot",
+                    "Kishilar orasidagi о‘zaro munosabat",
+                    "Suhbatdoshga ta’sir kо‘rsatish nutqi"
+                ],
+                cat: "cognitive"
+            },
+            {
+                id: 14,
+                q: "Faoliyat nima?",
+                answer: "Anglangan maqsad bilan boshqariladigan ichki (psixik) va tashqi (jismoniy) harakatlar",
+                options: [
+                    "Anglangan maqsad bilan boshqariladigan ichki (psixik) va tashqi (jismoniy) harakatlar",
+                    "Maqsadlarimiz mazmuni va uni bajarish usuli",
+                    "Kо‘nikma va malakalar jarayonining sodir bо‘lishi",
+                    "Bilishga bо‘lgan ehtiyoj asosida shakllanadigan motivlar"
+                ],
+                cat: "intro"
+            },
+            {
+                id: 15,
+                q: "Kо‘nikma bu…?",
+                answer: "Biror faoliyatni amalga oshirish uchun mavjud bilimlardan va malakalardan foydalana olish",
+                options: [
+                    "Biror faoliyatni amalga oshirish uchun mavjud bilimlardan va malakalardan foydalana olish",
+                    "Faoliyatda faollik kо‘rsatish ish-harakatlar yig‘indisi",
+                    "Avtomatlashgan harakatlar tizimi",
+                    "Faoliyatda ish-harakatlar yig‘indisi, avtomatlashgan harakatlar yig‘indisi"
+                ],
+                cat: "intro"
+            },
+            {
+                id: 16,
+                q: "Hozirgi zamon psixologiyasida shaxs faolligi manbai – bu?",
+                answer: "Ehtiyoj. Qiziqish",
+                options: ["Ehtiyoj. Qiziqish", "Ishtiyoq. Motiv", "Jinsiy mayllar", "Motiv. Ishtiyoq"],
+                cat: "personality"
+            },
+            {
+                id: 17,
+                q: "Avval ongli bajarilib, keyinchalik avtomatlashgan xatti-harakatlarga ... aytiladi.",
+                answer: "Malaka.",
+                options: ["Malaka.", "Ko’nikma.", "Odat", "Motiv"],
+                cat: "intro"
+            },
+            {
+                id: 18,
+                q: "Motiv bu-…?",
+                answer: "Ehtiyojlarni qondirish bilan bog‘liq bо‘lgan faoliyatga undovchi kuch",
+                options: [
+                    "Ehtiyojlarni qondirish bilan bog‘liq bо‘lgan faoliyatga undovchi kuch",
+                    "Ehtiyojlarning hissiy namoyon bо‘lishini aks ettiruvchi kechinmalari",
+                    "Dо‘stlik, о‘rtoqlik, uyatchanlik, sevgi hissini aks ettiruvchi kechinmalari",
+                    "Shaxsning ijtimoiy aks ettiruvchi ichki va tashqi kechinmalari"
+                ],
+                cat: "personality"
+            },
+            {
+                id: 19,
+                q: "Emotsiya bu -…?",
+                answer: "Ehtiyoj va qiziqishlar bilan bog‘liq bо‘lgan yoqimli va yoqimsiz kechinmalari",
+                options: [
+                    "Ehtiyoj va qiziqishlar bilan bog‘liq bо‘lgan yoqimli va yoqimsiz kechinmalari",
+                    "Ongimizning ma’lum narsa va hodisalarga yо‘nalishi",
+                    "Dо‘stlik, о‘rtoqlik, uyatchanlik, sevgi hissini aks ettiruvchi kechinmalari",
+                    "Shaxsning ijtimoiy aks ettiruvchi ichki va tashqi kechinmalari"
+                ],
+                cat: "personality"
+            },
+            {
+                id: 20,
+                q: "Iroda ta’rifini aniqlang.",
+                answer: "Maqsadga erishishda qiyinchiliklarni, tо‘siqlarni yengish bilan bog‘liq bо‘lgan ixtiyoriy, ongli harakat",
+                options: [
+                    "Maqsadga erishishda qiyinchiliklarni, tо‘siqlarni yengish bilan bog‘liq bо‘lgan ixtiyoriy, ongli harakat",
+                    "Narsa va xodisalarning ayrim xususiyatlarini ongda aks ettirish jarayoni",
+                    "Narsa va hodisalar о‘rtasidagi munosabatlarning umumlashgan holda aks etishi jarayoni",
+                    "Kishining ma’lum bir faoliyatni bajara olishga bо‘lgan layoqatni aks etishi jarayoni"
+                ],
+                cat: "personality"
+            },
+            {
+                id: 21,
+                q: "Individuallik bu...?",
+                answer: "Ayrim psixologik jarayonlarning har bir shaxsning о‘zigagina xos bо‘lgan xususiyatlari",
+                options: [
+                    "Ayrim psixologik jarayonlarning har bir shaxsning о‘zigagina xos bо‘lgan xususiyatlari",
+                    "Chaqaloq, tilni va oddiy malakalarni о‘zlashtira olmaydigan odam",
+                    "Shaxs psixologik xususiyatlarining qaytarilmaydigan birikmasi",
+                    "Shaxsning hayot davomida orttirgan tajribasi"
+                ],
+                cat: "personality"
+            },
+            {
+                id: 22,
+                q: "Diqqatning ta’rifi qaysi javobda tо‘g‘ri berilgan?",
+                answer: "Ongni bir nuqtaga to‘plab, muayyan bir obyektga faol qaratilishini aytamiz",
+                options: [
+                    "Ongni bir nuqtaga to‘plab, muayyan bir obyektga faol qaratilishini aytamiz",
+                    "Narsa va hodisalarni umumlashtirib aks ettirish",
+                    "Har qanday faoliyatning zaruriy mantiqiy sharti",
+                    "Narsa va xodisalarni yaxlit aks ettirish"
+                ],
+                cat: "cognitive"
+            },
+            {
+                id: 23,
+                q: "Sezgi – bu...?",
+                answer: "Atrofimizdagi narsa va hodisalaming sezgi a'zolarimizga bevosita ta'sir etishi natijasida ulaming ayrim belgi va xususiyatlarini miyamizda aks ettirilishini aytamiz.",
+                options: [
+                    "Atrofimizdagi narsa va hodisalaming sezgi a'zolarimizga bevosita ta'sir etishi natijasida ulaming ayrim belgi va xususiyatlarini miyamizda aks ettirilishini aytamiz.",
+                    "Narsalarning muhim belgi va xususiyatlarini yaxlit aks ettirish",
+                    "Dunyoni umumlashtirib aks ettirish",
+                    "Sezish jarayonida tug‘iladigan xush va noxush tuyg‘ularni aks ettirish"
+                ],
+                cat: "cognitive"
+            },
+            {
+                id: 24,
+                q: "Qorni ochlikni, chanqashni sezish qaysi sezgi turiga oid?",
+                answer: "Organik sezgi",
+                options: ["Organik sezgi", "To’yish sezgi", "Eshitish sezgi", "Teri sezgi"],
+                cat: "cognitive"
+            },
+            {
+                id: 25,
+                q: "Analizator – bu...?",
+                answer: "Tashqi va ichki muhitdan keladigan ta'sirotlami qabul qilib olib, fiziologik jarayon bo’lgan qo’zg’alishni psixik jarayonga, ya'ni sezgilarga aylantiruvchi nerv mexanizmlari tizimi.",
+                options: [
+                    "Tashqi va ichki muhitdan keladigan ta'sirotlami qabul qilib olib, fiziologik jarayon bo’lgan qo’zg’alishni psixik jarayonga, ya'ni sezgilarga aylantiruvchi nerv mexanizmlari tizimi.",
+                    "Sezgi a’zolarining bir turi afferent nerv, retseptor tashqi va ichki muhitdan keladigan ta'sirotlami qabul qilib olish",
+                    "Afferent nerv, retseptor, maxsus markaz, tashqi va ichki muhitdan keladigan ta'sirotlami qabul qilib olish",
+                    "Bosh miya pо‘stidagi maxsus markaz, tashqi va ichki muhitdan keladigan ta'sirotlami qabul qilib olish"
+                ],
+                cat: "intro"
+            },
+            {
+                id: 26,
+                q: "Idrok ta’rifini aniqlang?",
+                answer: "Sezgi a’zolariga bevosita ta'sir etig turgan narsa-hodisalar obrazlarini kishi ongida bir butun holda aks ettirilishiga aytiladi",
+                options: [
+                    "Sezgi a’zolariga bevosita ta'sir etig turgan narsa-hodisalar obrazlarini kishi ongida bir butun holda aks ettirilishiga aytiladi",
+                    "Butun organizmdagi sezgilar yig‘indisini aks ettirish",
+                    "Narsa va hodisalarning muhim belgi va xususiyatlarini yaxlit aks ettirish",
+                    "Voqelikni ilgari egallagan tajriba va malakalar asosida aks ettirish"
+                ],
+                cat: "cognitive"
+            },
+            {
+                id: 27,
+                q: "Gallyutsinatsiya - bu ...?",
+                answer: "Inson ongida turli obrazlarning  xayolan, fikran paydo bo’lishidan iborat idrokning psixopatalogik hodisasiga",
+                options: [
+                    "Inson ongida turli obrazlarning  xayolan, fikran paydo bo’lishidan iborat idrokning psixopatalogik hodisasiga",
+                    "Bor narsani to’g’ri idrok qilish",
+                    "Shaxsning idrok qilish qobiliyati",
+                    "Idrokning shaxs va uning tajribasiga bog’liqligi"
+                ],
+                cat: "cognitive"
+            },
+            {
+                id: 28,
+                q: "Narsa va hodisalarni, uni ayni paytda idrok qilmay esga tushirish…….?",
+                answer: "Eslash",
+                options: ["Eslash", "Esga tushirish", "Bevosita esga tushirish", "Vaqt o’tkazib eslash"],
+                cat: "cognitive"
+            },
+            {
+                id: 29,
+                q: "O’tmishda idrok qilingan narsalarning his-tuyg’u, fikr va ish-harakatlarning ongimizda qayta tiklanishi............ deb ataladi?",
+                answer: "Esga tushirish",
+                options: ["Esga tushirish", "Bevosita tushirish", "Vaqt o’tkazib esga tushirish", "Vaqt o’tkazmay tushirish"],
+                cat: "cognitive"
+            },
+            {
+                id: 30,
+                q: "Beixtiyor esda qoldirishda qaysi jarayon asosiy rol o’ynaydi?",
+                answer: "Qiziqish",
+                options: ["Qiziqish", "Hajmi", "Tajriba", "Shakl"],
+                cat: "cognitive"
+            },
+            {
+                id: 31,
+                q: "Faoliyat turlari?",
+                answer: "O‘yin, ta`lim, mehnat",
+                options: [
+                    "O‘yin, ta`lim, mehnat",
+                    "Ijodiy ish jarayoni",
+                    "Ta’lim-tarbiya jarayoni",
+                    "Qiziqish, intilish, faollik kо‘rsatish"
+                ],
+                cat: "intro"
+            },
+            {
+                id: 32,
+                q: "Hissiyot bu -...?",
+                answer: "Narsa va xodisalarga bо‘lgan munosabatimiz va ulardan hosil bо‘ladigan kechinmalarning ongda aks etishi",
+                options: [
+                    "Narsa va xodisalarga bо‘lgan munosabatimiz va ulardan hosil bо‘ladigan kechinmalarning ongda aks etishi",
+                    "Inson psixikasining о‘ziga xosligi va atrofidagilarga bо‘lgan munosabatida namoyon bо‘ladi",
+                    "Narsa va xodisalarni, kechirilgan tuyg‘u va hislarni esda qoldirish, esga tushirishdan iborat psixik jarayon",
+                    "Kishining yashash sharoiti, ta’lim-tarbiyasi va atrofidagilarga bо‘lgan munosabatida namoyon bо‘ladi"
+                ],
+                cat: "personality"
+            },
+            {
+                id: 33,
+                q: "Idrok qanday psixik jarayon?",
+                answer: "Murakkab psixik jarayon",
+                options: ["Murakkab psixik jarayon", "Oddiy psixik jarayon", "Og‘riqli psixik jarayon", "Muvozanatli psixik jarayon"],
+                cat: "cognitive"
+            },
+            {
+                id: 34,
+                q: "Faoliyat maqsadi ko'ra xotira turini aniqlang?",
+                answer: "Ixtiyoriy, ixtiyorsiz",
+                options: [
+                    "Ixtiyoriy, ixtiyorsiz",
+                    "Harakat, emotsional, obrazli",
+                    "Qisqa va uzoq muddatli",
+                    "Operativ, sо‘z-mantiq"
+                ],
+                cat: "cognitive"
+            },
+            {
+                id: 35,
+                q: "Odam o’zini oldiga hech qanday maqsad qo’ymasdan irodani ishga solmasdan qandaydir o’z-o’ziga obraz va tasavvurlami yaratishga.................aytiladi?",
+                answer: "Ixtiyorsiz xayol",
+                options: ["Ixtiyorsiz xayol", "Fantastik xayol", "Ijodiy xayol", "Tasavvur xayol"],
+                cat: "cognitive"
+            },
+            {
+                id: 36,
+                q: "....................... oldindan belgilangan maqsad asosida iroda kuchini ishga solib, muayyan obraz va tasavurlarni yaratishga aytiladi?",
+                answer: "Ixtiyoriy xayol",
+                options: ["Ixtiyoriy xayol", "Ixtiyorsiz xayol", "Tasavvur xayol", "Fantastik xayol"],
+                cat: "cognitive"
+            },
+            {
+                id: 37,
+                q: "Tafakkur bu-?",
+                answer: "Inson aqliy faoliyatining yuksak shaklidir",
+                options: [
+                    "Inson aqliy faoliyatining yuksak shaklidir",
+                    "Insonning fikrlash faoliyati",
+                    "Muammoli vaziyatni hal qilish",
+                    "Atrof-muhitni oddiy aks ettirish"
+                ],
+                cat: "cognitive"
+            },
+            {
+                id: 38,
+                q: "Shunday bir tafakkur operasiyasidirki, uning yordami bilan biz narsa va hodisalami fikran yoki amaliy va xususiyatlami tahlil qilamiz?",
+                answer: "Analiz",
+                options: ["Analiz", "Taqqoslash", "Klassifikasiya", "Abstraksiyalash"],
+                cat: "cognitive"
+            },
+            {
+                id: 39,
+                q: "Shunday bir tafakkur operasiyasidirki, biz narsa va hodisalaming analizda bo’lingan, ajratilgan ayrim qismlarini sintez yordami bilan fikran va amaliy ravishda birlashtirib, butun holiga keltiramiz?",
+                answer: "Sintez",
+                options: ["Sintez", "Taqqoslash", "Klassifikasiya", "Abstraksiyalash"],
+                cat: "cognitive"
+            },
+            {
+                id: 40,
+                q: "Narsa va hodisalaming belgi va xususiyatlari haqida tasdiqlovchi yoki inkor qilib aytilgan fikr..............deb ataladi?",
+                answer: "Hukm",
+                options: ["Hukm", "Abstraksiyalash", "Tushuncha", "Mavhumlashtirish"],
+                cat: "cognitive"
+            },
+            {
+                id: 41,
+                q: "Uzoq davom etadigan anchagina kuchli hissiy holatdir?",
+                answer: "Kayfiyat",
+                options: ["Kayfiyat", "Stress", "Hissiyot", "Extiros"],
+                cat: "personality"
+            },
+            {
+                id: 42,
+                q: "Stress sо‘zining ma’nosi nima?",
+                answer: "Inglizcha – zо‘riqish",
+                options: ["Inglizcha – zо‘riqish", "Lotincha – ichki xayajonlanish", "Yunoncha – kuch", "Yunoncha – zaiflik"],
+                cat: "personality"
+            },
+            {
+                id: 43,
+                q: "Odamning aqliy faoliyati bilan bog'liq bo’lgan hislar?",
+                answer: "Intellektual hislar",
+                options: ["Intellektual hislar", "Axloqiy hislar", "Estetik hislar", "Praksik hislar"],
+                cat: "personality"
+            },
+            {
+                id: 44,
+                q: "Kishining shunday faolligidirki, bunday faollik oldindan biror maqsad qo'yib va shu maqsadga erishish vositalarini oldindan belgilab, ongli ravishda zo'r berish natijasida voqe bo'ladi?",
+                answer: "Iroda",
+                options: ["Iroda", "Stress", "Affekt", "Extiros"],
+                cat: "personality"
+            },
+            {
+                id: 45,
+                q: "Temperament so‘zining ma’nosi?",
+                answer: "Lotincha ≪ temperamentum ≫ degan so‘zdan olingan bo‘lib, ≪ aralashma ≫ demakdir",
+                options: [
+                    "Lotincha ≪ temperamentum ≫ degan so‘zdan olingan bo‘lib, ≪ aralashma ≫ demakdir",
+                    "Turkcha ≪ temperamentum ≫ degan so‘zdan olingan bo‘lib, ≪ aralashma ≫ demakdir",
+                    "O`zbekcha ≪ temperamentum ≫ degan so‘zdan olingan bo‘lib, ≪ aralashma ≫ demakdir",
+                    "Arabcha ≪ temperamentum ≫ degan so‘zdan olingan bo‘lib, ≪ aralashma ≫ demakdir"
+                ],
+                cat: "personality"
+            },
+            {
+                id: 46,
+                q: "Temperament haqidagi dastlabki ta’limot kim tomonidan yaratilgan?",
+                answer: "Gippokrat",
+                options: ["Gippokrat", "Aritsotel", "I.P.Pavlov", "Demokrit"],
+                cat: "personality"
+            },
+            {
+                id: 47,
+                q: "Xolerik bu…?",
+                answer: "Kuchli, lekin muvozanatsiz, ya’ni qo‘zg‘alish tormozlanishdan ustun chiqadigan, qizg‘in, jo‘shqin, tip",
+                options: [
+                    "Kuchli, lekin muvozanatsiz, ya’ni qo‘zg‘alish tormozlanishdan ustun chiqadigan, qizg‘in, jo‘shqin, tip",
+                    "Aktiv, harakatchan, kо‘ngilsizliklarni yengil о‘tkazib yuboruvchi tip",
+                    "Yuragi keng, harakatlari va nutqi bir maromda bо‘lgan, tuyg‘ularga boy bо‘lgan tip",
+                    "Ta’sirchan, chuqur kechinmalarga, nutqga boy gap kо‘tara olmaydigan tip"
+                ],
+                cat: "personality"
+            },
+            {
+                id: 48,
+                q: "Xarakter-bu...?",
+                answer: "Shaxsda muhit va tarbiya ta’siri ostida tarkib topgan va uning irodaviy faolligida, tevarak-atrofdagi olamga, o‘z-o‘ziga bolgan munosabatlarida namoyon boladigan individual xususiyat",
+                options: [
+                    "Shaxsda muhit va tarbiya ta’siri ostida tarkib topgan va uning irodaviy faolligida, tevarak-atrofdagi olamga, o‘z-o‘ziga bolgan munosabatlarida namoyon boladigan individual xususiyat",
+                    "Kishilarga xos bо‘lgan xarakter xislatlar, kishining xulq-atvorida, uning xatti-harakatlarida namoyon bо‘ladigan tug‘ma xususiyat",
+                    "Kishining xulq-atvorida, uning xatti-harakatlarida namoyon bо‘ladigan tug‘ma xususiyat",
+                    "Odamning ayrim paytlarda mardlik, salobatlilik, rostgо‘ylik kо‘rsatishidagi yakka xususiyat"
+                ],
+                cat: "personality"
+            },
+            {
+                id: 49,
+                q: "Insoning o ’zini xayolan suhbatdoshi o’rniga qo’yish orqali uning kechinmalari va hissiyotlarini tushunishga intilishi nima deb ataladi?",
+                answer: "Empatiya",
+                options: ["Empatiya", "Kommunikasiya", "Steriotiplashtirish", "Identifikasiya"],
+                cat: "personality"
+            },
+            {
+                id: 50,
+                q: "Inson tanasi yoki uning qismlari yordamida ifodalanadigan harakatlar tizimidir?",
+                answer: "Pantomimika",
+                options: ["Pantomimika", "Jestlar", "Astenik", "Stenik"],
+                cat: "personality"
+            },
+            {
+                id: 51,
+                q: "Qobiliyatlar nimada namoyon bо‘ladi?",
+                answer: "Faoliyat jarayonida",
+                options: ["Faoliyat jarayonida", "Yashash jarayonida", "О‘yinda", "Ta’lim jarayonida"],
+                cat: "personality"
+            },
+            {
+                id: 52,
+                q: "Miya fikrlarimizni mahorat bilan boshqarib, inson organizmining beshta asosiy tuyg‘ulari…..nazorat qiladi?",
+                answer: "Ko‘rish, eshitish, ta’m bilish, hid bilish va sezishni",
+                options: [
+                    "Ko‘rish, eshitish, ta’m bilish, hid bilish va sezishni",
+                    "Diqqat, xotira, idrok, sezishni",
+                    "Xayol, tafakkur, eshitishni",
+                    "O’qish, yozish, ta'limni"
+                ],
+                cat: "cognitive"
+            },
+            {
+                id: 53,
+                q: "Xotira jarayonlari ko’rsatilgan qatorni toping?",
+                answer: "Esda olib qolish, esda saqlash, esga tushirish, unutish, tanish, eslash",
+                options: [
+                    "Esda olib qolish, esda saqlash, esga tushirish, unutish, tanish, eslash",
+                    "Ixtiyoriy, ixtiyorsiz",
+                    "Obrazli, mantiqiy",
+                    "Harakatli, emotsional"
+                ],
+                cat: "cognitive"
+            },
+            {
+                id: 54,
+                q: "Faoliyatda motiv qanday vazifani bajaradi?",
+                answer: "Undovchilik",
+                options: ["Undovchilik", "Signallik aks ettirish", "Kо‘nikma-malakalarni namoyon etish", "Maqsadga yо‘naltirish va aks ettirish"],
+                cat: "personality"
+            },
+            {
+                id: 55,
+                q: "Odamning har xil yosh bosqichlarida psixik rivojlanishining xususiyatlarini o`rganadigan psixologiya tarmog`i bu…?",
+                answer: "Yosh davrlar psixologiyasi",
+                options: ["Yosh davrlar psixologiyasi", "Umumiy psixologiya", "Zoopsixologiya", "Pedagogik psixologiya"],
+                cat: "development"
+            },
+            {
+                id: 56,
+                q: "“Biz bolalarni o'rgana olmasdan turib, tarbiyalay olmaymiz” ushbu fikr muallifi kim?",
+                answer: "Ushinskiy",
+                options: ["Ushinskiy", "Elkonin", "Petrovskiy", "Xoll"],
+                cat: "development"
+            },
+            {
+                id: 57,
+                q: "Yosh psixologiyasining predmeti nimadan iborat?",
+                answer: "Inson psixikasining yosh jihatdan taraqqiyoti, psixik jarayonlar hamda inson shaxsi xislatlarining ontogenezini o‘rganishdan iborat.",
+                options: [
+                    "Inson psixikasining yosh jihatdan taraqqiyoti, psixik jarayonlar hamda inson shaxsi xislatlarining ontogenezini o‘rganishdan iborat.",
+                    "Psixik jarayonlarning, bilimlarni o‘zlashtirishning yosh imkoniyatlarini tadqiq qilish",
+                    "Shaxs rivojlanishining muhim omillarini o‘rganish",
+                    "Psixologiyani qonuniyatlari va mexanizmlarini o’rganishdan iborat"
+                ],
+                cat: "development"
+            },
+            {
+                id: 58,
+                q: "“Inson tarbiya predmeti sifatida” nomli asar muallifi?",
+                answer: "K.D. Ushinskiy",
+                options: ["K.D. Ushinskiy", "S.Xoll", "V.Preyer", "N. Elkonin"],
+                cat: "development"
+            },
+            {
+                id: 59,
+                q: "E.Erikson bo’yicha 3-davr nima deb nomlanadi?",
+                answer: "O`yin Yoshi",
+                options: ["O`yin Yoshi", "Bog’cha Yoshi", "Maktab Yoshi", "O’smirlik Yoshi"],
+                cat: "development"
+            },
+            {
+                id: 60,
+                q: "Senzitiv davr bu....?",
+                answer: "U yoki bu psixik xususiyatlar va sifatlarning rivojlanishi uchun eng qulay sharoitlar bo‘lgan yosh davrlari",
+                options: [
+                    "U yoki bu psixik xususiyatlar va sifatlarning rivojlanishi uchun eng qulay sharoitlar bo‘lgan yosh davrlari",
+                    "Har xillik davri",
+                    "Bolalikdan o'smirlikka o'tish davri",
+                    "Kamolat bo’sag’asi davri"
+                ],
+                cat: "development"
+            },
+            {
+                id: 61,
+                q: "Yosh va pedagogik psixologiya fan sifatida qachon taraqqiy etib rivojlangan?",
+                answer: "XIX asrning ikkinchi yarmida",
+                options: ["XIX asrning ikkinchi yarmida", "XX asrning ikkinchi yarmida", "XIX asrning birinchi yarmida", "XX asrning boshlarida"],
+                cat: "development"
+            },
+            {
+                id: 62,
+                q: "Yosh psixologiyasining asosiy metodologik tamoyillari qaysilar?",
+                answer: "determinizm tamoyili, ong va faoliyatning birligi tamoyili, psixikaning faoliyatda rivojlanishi tamoyili",
+                options: [
+                    "determinizm tamoyili, ong va faoliyatning birligi tamoyili, psixikaning faoliyatda rivojlanishi tamoyili",
+                    "determinizm tamoyili, ko'rsatmalilik",
+                    "ong va faoliyatning birligi tamoyili, izchillik",
+                    "Barcha javoblar to’g’ri"
+                ],
+                cat: "development"
+            },
+            {
+                id: 63,
+                q: "Yosh va pedagogik psixologiya fanini taraqqiy etishda o’zbekistonlik olimlar ko’rsatilgan qatorni toping.",
+                answer: "M.G.Davletshin,  E.G’.G’оziеv",
+                options: [
+                    "M.G.Davletshin,  E.G’.G’оziеv",
+                    "V.N.Taytishеv, N.I.Nоvikоv",
+                    "A.N.Radishchеv, M.G.Davlеtshin",
+                    "N.V.Krutеstkiy, E.G’.G’оziеv"
+                ],
+                cat: "development"
+            },
+            {
+                id: 64,
+                q: "Ontogenez bu...?",
+                answer: "insonning tug’ilganidan umrining oxirigacha bo’lgan taraqqiyot  davri.",
+                options: [
+                    "insonning tug’ilganidan umrining oxirigacha bo’lgan taraqqiyot  davri.",
+                    "har bir davrdagi rivojlanishning o’ziga xos qulay davri.",
+                    "inglizcha so’z bo’lib, sinash, tekshirish demakdir",
+                    "Psixik rivojlanish davri"
+                ],
+                cat: "development"
+            },
+            {
+                id: 65,
+                q: "Prenatal davr qanday davr?",
+                answer: "Xomila davri",
+                options: ["Xomila davri", "Keksalik davri", "Bolalik davri", "O’smirlik davri"],
+                cat: "development"
+            },
+            {
+                id: 66,
+                q: "“Men”, “o’zim” konsepsiyasi bolada qaysi yosh davrida vujudga keladi?",
+                answer: "Ilk bolalikda davrida",
+                options: ["Ilk bolalikda davrida", "Yoshlik davri", "Go’daklik davrida", "Yetuklik davri"],
+                cat: "development"
+            },
+            {
+                id: 67,
+                q: "Ilk bolalik davrining asosiy faoliyati bu…?",
+                answer: "Predmetli faoliyat",
+                options: ["Predmetli faoliyat", "O’yin faoliyati", "O’qish faoliyati", "Mehnat faoliyati"],
+                cat: "development"
+            },
+            {
+                id: 68,
+                q: "Maktabgacha yosh davri nechi bosqichni o’z ichiga oladi?",
+                answer: "3 bosqich kichik,o’rta, katta.",
+                options: ["3 bosqich kichik,o’rta, katta.", "2 bosqich kichik,o’rta", "2 bosqich kichik,katta", "1 bosqich katta"],
+                cat: "development"
+            },
+            {
+                id: 69,
+                q: "Maktabgacha yosh davrining asosiy faoliyati bu…?",
+                answer: "O’yin",
+                options: ["O’yin", "O’qish", "Mehnat", "To’g’ri javob berilmagan"],
+                cat: "development"
+            },
+            {
+                id: 70,
+                q: "Bolaning о‘yin jarayoni va uni tashkil qilishda tajriba, bilim va kо‘nikmalardan ijodiy foydalanishi nima deb nomlanadi?",
+                answer: "О‘yin kompetensiyasi",
+                options: ["О‘yin kompetensiyasi", "Kommunikativ kompetensiya", "Ijtimoiy kompetensiya", "Bilish kompetensiyasi"],
+                cat: "development"
+            },
+            {
+                id: 71,
+                q: "Maktabgacha yoshidagi bolalar diqqatini qaysi turi ko'proq rivojlangan bo’ladi?",
+                answer: "Ixtiyorsiz",
+                options: ["Ixtiyorsiz", "Ixtiyoriy", "Mofiqlashgan", "Barcha turlari"],
+                cat: "development"
+            },
+            {
+                id: 72,
+                q: "Bolalardagi predmetni idrok qilish necha oydan boshlanadi?",
+                answer: "7 oydan",
+                options: ["7 oydan", "6 oydan", "5 oydan", "8 oydan"],
+                cat: "development"
+            },
+            {
+                id: 73,
+                q: "Bolaning shaxsi va shaxsiy xislatlari asosan qaysi davrda rivojlanadi?",
+                answer: "Bog’cha davrida",
+                options: ["Bog’cha davrida", "O’spirinlik davri", "Maktab davrida", "Yetuklik davri"],
+                cat: "development"
+            },
+            {
+                id: 74,
+                q: "Kichik maktab yoshida o’quv jarayonida asosan o’qituvchilar boladan nimani talab qiladi?",
+                answer: "Diqqat",
+                options: ["Diqqat", "Xotira", "Xayol", "Xissiyot"],
+                cat: "development"
+            },
+            {
+                id: 75,
+                q: "Bolaning psixik faoliyatni rejalashtirish, boshqarish, nazorat qilish kabi murakkab shakllariga javob beradigan maxsus bo‘limlari necha yoshda to’liq rivojlanadi?",
+                answer: "7",
+                options: ["7", "12", "11", "8"],
+                cat: "development"
+            },
+            {
+                id: 76,
+                q: "Kichik maktab yoshidagi o‘quvchi faolligining necha xil ko’rinishi va uslubi mavjud?",
+                answer: "3",
+                options: ["3", "5", "8", "7"],
+                cat: "development"
+            },
+            {
+                id: 77,
+                q: "Kichik maktab yoshi davrida qanday xotira jadallashib rivojlanadi?",
+                answer: "Obrazli",
+                options: ["Obrazli", "Tezkor", "Passiv", "Aktiv"],
+                cat: "development"
+            },
+            {
+                id: 78,
+                q: "Bu metod ijtimoiy psixologiya metodi bo’lib, qo’yilgan savollarga javob olishga va buning natijasida ma’lumot olishga mo’ljallangan. Bu qaysi metod?",
+                answer: "So’rovnoma",
+                options: ["So’rovnoma", "Sotsiometrik", "Biografiya", "Qiyoslash"],
+                cat: "intro"
+            },
+            {
+                id: 79,
+                q: "“Akseleratsiya” so’zining ma’nosi nima?",
+                answer: "Jadallashish",
+                options: ["Jadallashish", "Sekinlashish", "Yetuklik", "Balog’at"],
+                cat: "development"
+            },
+            {
+                id: 80,
+                q: "O`smirlik yoshida o`zaro munosabatlarning xususiyatlari va «tanglik» davrining kеchishi nima bilan aniqlanadi?",
+                answer: "O`smir organizmida anatomfiziologik o`zgarishlar bilan",
+                options: [
+                    "O`smir organizmida anatomfiziologik o`zgarishlar bilan",
+                    "O`smir shaxsining shakllanish xususiyatlari o`sishi bilan.",
+                    "O`smirda o`qish motivlarining sеkin tarkib topishi bilan",
+                    "Tashqi ijtimoiy tazyiqlar kuchi bilan"
+                ],
+                cat: "development"
+            },
+            {
+                id: 81,
+                q: "O’smirlik davri qanday psixologik ko‘rinishlari bilan xarakterlanadi?",
+                answer: "«o‘tish davri», »krizis davr», «qiyin davr»",
+                options: [
+                    "«o‘tish davri», »krizis davr», «qiyin davr»",
+                    "Balog’at davri",
+                    "Raxnomolik, xomiylik",
+                    "Kamolot bo’sag’asi"
+                ],
+                cat: "development"
+            },
+            {
+                id: 82,
+                q: "O’smirlik davri necha bosqichga bo’linadi?",
+                answer: "2 bosqich kichik va katta",
+                options: ["2 bosqich kichik va katta", "1 bosqich o’smirlik", "3 bosqich kichik,o’rta,katta", "Barcha javoblar to’g’ri"],
+                cat: "development"
+            },
+            {
+                id: 83,
+                q: "O’smirlik davrining eng yetakchi asosiy faoliyati bu…?",
+                answer: "Muloqot",
+                options: ["Muloqot", "O’qish", "Mehnat", "O’yin"],
+                cat: "development"
+            },
+            {
+                id: 84,
+                q: "Ta`surotni qabul qilib oladigan retseptorlar hamda javob reaktsiyasini qaytaruvchi organlar bilan bog’laydigan sezuvchi nervlar nima deyiladi?",
+                answer: "pereferik",
+                options: ["pereferik", "Kinestetik", "Vegitativ", "Verbal"],
+                cat: "intro"
+            },
+            {
+                id: 85,
+                q: "Ilk o’spirinlik yoshi necha yoshlarni o’z ichiga oladi?",
+                answer: "14-15-17-18 yosh",
+                options: ["14-15-17-18 yosh", "15-25-28 yosh", "11-13-15 yosh", "7-9-10 yosh"],
+                cat: "development"
+            },
+            {
+                id: 86,
+                q: "Kim tomonidan 1920 yilda o’spirinlik haqida nazariyalar ko’pligi ta’kidlangan va 3 ta yirik yo‘nalishlarni ajratib ko‘rsatgan?",
+                answer: "L.Vigotskiy",
+                options: ["L.Vigotskiy", "G.Levin", "S.Xoll", "V.Stellin"],
+                cat: "development"
+            },
+            {
+                id: 87,
+                q: "Qaysi davrda odamning fuqaro sifatida shakllanishi, uning ijtimoiy jihatdan yetilishi, o’z taqdirini o’zi hal qilishi, faol ishtiroki kuzatiladi?",
+                answer: "O’spirinlik davri",
+                options: ["O’spirinlik davri", "Yetuklik davri", "O’smirlik davri", "Maktabgacha yosh davri"],
+                cat: "development"
+            },
+            {
+                id: 88,
+                q: "Yoshlik davri nechi yoshlarni o’z ichiga oladi?",
+                answer: "18-23 yosh",
+                options: ["18-23 yosh", "23-28 yosh", "20-30 yosh", "35-40 yosh"],
+                cat: "development"
+            },
+            {
+                id: 89,
+                q: "Sezgirlikning barqarorlashuvi necha yoshgacha davom etadi?",
+                answer: "15-45 yoshgacha",
+                options: ["15-45 yoshgacha", "25-50 yoshgacha", "30-35 yoshgacha", "40-55 yoshgacha"],
+                cat: "cognitive"
+            },
+            {
+                id: 90,
+                q: "“Ong faoliyatda paydo bo’lib, faoliyatda shakllanadi” degan fikr muallifi bu…?",
+                answer: "S.L.Rubinshteyn",
+                options: ["S.L.Rubinshteyn", "I.S.Vigotiskiy", "Stenli Xoll, Bolduin", "Ushinskiy"],
+                cat: "intro"
+            },
+            {
+                id: 91,
+                q: "G.S. Abramova bo‘yicha yosh davrlari nechta turga bo'lingan?",
+                answer: "11",
+                options: ["11", "10", "7", "8"],
+                cat: "development"
+            },
+            {
+                id: 92,
+                q: "Freydizm yo’nalishiga kim asos solgan?",
+                answer: "Z.Freyd",
+                options: ["Z.Freyd", "Dj.Lokk", "D.Paven", "B.Bekon"],
+                cat: "intro"
+            },
+            {
+                id: 93,
+                q: "Ankеta mеtоdi qanday usulda o’tkaziladi va nеchta guruhga bo’linadi?",
+                answer: "Оmmaviy so’rоq asоsida 3 turli",
+                options: [
+                    "Оmmaviy so’rоq asоsida 3 turli",
+                    "Turli aqliy o’yinlar asоsida, 2 turli",
+                    "Sinalоvchining o’ziga bildirmagan holda chetdan kuzatish 3 turli",
+                    "Sinalоvchi qiziqqan fan asоsida savоllar berish orqali 5 turda"
+                ],
+                cat: "intro"
+            },
+            {
+                id: 94,
+                q: "Pubertat (jinsiy yetilish) davri necha yoshlarni o’z ichiga oladi?",
+                answer: "14 yoshdan 18 yoshgacha",
+                options: ["14 yoshdan 18 yoshgacha", "6 yoshdan 10 yoshgacha", "7 yoshdan 12 yoshgacha", "18 yoshdan 25 yoshgacha"],
+                cat: "development"
+            },
+            {
+                id: 95,
+                q: "Kichik yoshdagi o’quvchilar xotirasi kattalarning xotirasidan qanday farqlanadi?",
+                answer: "Ko’p jihatdan farq qiladi",
+                options: ["Ko’p jihatdan farq qiladi", "Unchalik farq qilmaydi", "Qisman ozgina farq qiladi", "Umuman boshqa-boshqa"],
+                cat: "development"
+            },
+            {
+                id: 96,
+                q: "Maktabgacha davrdagi bolalarda qanday psixik jarayonlar ixtiyoriylashib rivojlana boshlaydi?",
+                answer: "Irodaviy",
+                options: ["Irodaviy", "Ta’limiy", "Jismoniy", "Nutqiy"],
+                cat: "development"
+            },
+            {
+                id: 97,
+                q: "Obrazli xotira asosan qaysi davrda eng kuchli rivojlanadi?",
+                answer: "Kichik maktab davrida",
+                options: ["Kichik maktab davrida", "Maktabgacha davrida", "O’rta maktab yoshida", "Chaqaloqlik davrida"],
+                cat: "development"
+            },
+            {
+                id: 98,
+                q: "Qaysi davr bolaning nutqi va nutq faoliyati to’g’ri, maqsadga muvofiq rivojlanishi bosqichi hisoblanadi?",
+                answer: "Maktabgacha yoshi davri",
+                options: ["Maktabgacha yoshi davri", "Kichik maktab yosh davri", "Ilk bolalik davri", "Go’daklik davri"],
+                cat: "development"
+            },
+            {
+                id: 99,
+                q: "Yetuklik davrining birinchi bosqichi qaysi yosh oralig‘ini qamrab oladi?",
+                answer: "28–35 yosh",
+                options: ["28–35 yosh", "18–25 yosh", "36–45 yosh", "55–65 yosh"],
+                cat: "development"
+            },
+            {
+                id: 100,
+                q: "Yetuklik davrida faoliyat samaradorligi asosan nimaga tayanadi?",
+                answer: "Malaka va mahoratga",
+                options: ["Malaka va mahoratga", "Kuchli asab zo‘riqishiga", "Tasodifiy harakatlarga", "Faqat jismoniy kuchga"],
+                cat: "development"
+            }
+        ];
+
+        // Global App States
+        let shuffledQuestions = [];
+        let activeQuestions = [];
+        let currentIndex = 0;
+        let quizMode = 'study'; // 'study' or 'exam'
+        let examTimerInterval = null;
+        let examSecondsLeft = 3600; // 60 minutes
+        let examAnswers = {}; // { qId: selectedOption }
+        let studyResults = {}; // { qId: { correct: boolean, selectedOption: string } }
+        let bookmarkedQuestionIds = [];
+
+        // Safe LocalStorage Retrieval to prevent crashes in sandboxed iframes
+        try {
+            bookmarkedQuestionIds = JSON.parse(localStorage.getItem('bookmarked_psycho_questions') || '[]');
+        } catch (e) {
+            bookmarkedQuestionIds = [];
+        }
+
+        // Shuffling items
+        function shuffleArray(array) {
+            for (let i = array.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [array[i], array[j]] = [array[j], array[i]];
+            }
+            return array;
+        }
+
+        // Initialize All Options to be random per question
+        function initializeQuestions() {
+            shuffledQuestions = rawQuestionsData.map(q => {
+                const shuffledOpts = shuffleArray([...q.options]);
+                return {
+                    ...q,
+                    options: shuffledOpts
+                };
+            });
+        }
+
+        function loadStateFromLocalStorage() {
+            try {
+                const savedStudyResults = localStorage.getItem('psycho_study_results');
+                if (savedStudyResults) {
+                    studyResults = JSON.parse(savedStudyResults);
+                }
+            } catch (e) {
+                studyResults = {};
+            }
+        }
+
+        function saveStateToLocalStorage() {
+            try {
+                localStorage.setItem('psycho_study_results', JSON.stringify(studyResults));
+                localStorage.setItem('bookmarked_psycho_questions', JSON.stringify(bookmarkedQuestionIds));
+            } catch (e) {
+                // Ignore silently if storage is blocked
+            }
+        }
+
+        // Shuffle current set
+        function shuffleCurrentQuestions() {
+            shuffledQuestions = shuffleArray(shuffledQuestions);
+            shuffledQuestions.forEach(q => {
+                q.options = shuffleArray([...q.options]);
+            });
+            currentIndex = 0;
+            filterQuestions();
+        }
+
+        // Mode Switching
+        function changeQuizMode(mode) {
+            quizMode = mode;
+            const studyBtn = document.getElementById('modeStudyBtn');
+            const examBtn = document.getElementById('modeExamBtn');
+            const timerContainer = document.getElementById('examTimerContainer');
+            const examSubmitBtn = document.getElementById('examSubmitBtn');
+
+            if (mode === 'study') {
+                studyBtn.className = "flex-1 py-2 text-xs font-bold rounded-xl transition-all bg-white dark:bg-slate-800 text-slate-800 dark:text-white shadow-sm";
+                examBtn.className = "flex-1 py-2 text-xs font-bold rounded-xl transition-all text-slate-500 dark:text-slate-400";
+                timerContainer.classList.add('hidden');
+                examSubmitBtn.classList.add('hidden');
+                clearInterval(examTimerInterval);
+            } else {
+                examBtn.className = "flex-1 py-2 text-xs font-bold rounded-xl transition-all bg-white dark:bg-slate-800 text-slate-800 dark:text-white shadow-sm";
+                studyBtn.className = "flex-1 py-2 text-xs font-bold rounded-xl transition-all text-slate-500 dark:text-slate-400";
+                timerContainer.classList.remove('hidden');
+                examSubmitBtn.classList.remove('hidden');
+                startExamTimer();
+            }
+            renderQuiz();
+            renderQuestionMap();
+        }
+
+        function startExamTimer() {
+            clearInterval(examTimerInterval);
+            examSecondsLeft = 3600; // Reset
+            updateTimerDisplay();
+            examTimerInterval = setInterval(() => {
+                examSecondsLeft--;
+                updateTimerDisplay();
+                if (examSecondsLeft <= 0) {
+                    clearInterval(examTimerInterval);
+                    finishExam(true);
+                }
+            }, 1000);
+        }
+
+        function updateTimerDisplay() {
+            const minutes = Math.floor(examSecondsLeft / 60);
+            const seconds = examSecondsLeft % 60;
+            document.getElementById('examTimerText').innerText = 
+                `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+        }
+
+        // Search & Filtering
+        function filterQuestions() {
+            const filterVal = document.getElementById('categoryFilter').value;
+            const searchVal = document.getElementById('searchInput').value.toLowerCase();
+
+            activeQuestions = shuffledQuestions.filter(q => {
+                const matchesSearch = q.q.toLowerCase().includes(searchVal) || q.answer.toLowerCase().includes(searchVal);
+                
+                if (filterVal === 'all') {
+                    return matchesSearch;
+                } else if (filterVal === 'bookmarked') {
+                    return bookmarkedQuestionIds.includes(q.id) && matchesSearch;
+                } else {
+                    return q.cat === filterVal && matchesSearch;
+                }
+            });
+
+            document.getElementById('filteredCountBadge').innerText = `${activeQuestions.length} / ${rawQuestionsData.length}`;
+            currentIndex = 0;
+            renderQuiz();
+            renderQuestionMap();
+            updateStats();
+        }
+
+        // Render Test details
+        function renderQuiz() {
+            const container = document.getElementById('optionsListContainer');
+            const explanationCard = document.getElementById('explanationCard');
+            
+            if (activeQuestions.length === 0) {
+                document.getElementById('questionTextDisplay').innerText = "Belgilangan parametr bo'yicha savol topilmadi! Filter yoki qidiruv so'zini to'g'rilang.";
+                document.getElementById('questionIndexBadge').innerText = "SAVOL 0";
+                document.getElementById('questionSourceBadge').innerText = "";
+                container.innerHTML = `
+                    <div class="p-6 text-center text-slate-400 dark:text-slate-500 font-semibold border-2 border-dashed border-slate-200 dark:border-slate-800 rounded-2xl">
+                        Natija topilmadi.
+                    </div>`;
+                explanationCard.classList.add('hidden');
+                return;
+            }
+
+            const current = activeQuestions[currentIndex];
+            
+            // Set Badge texts
+            document.getElementById('questionIndexBadge').innerText = `SAVOL ${current.id} (${currentIndex + 1} / ${activeQuestions.length})`;
+            
+            let catName = "Psixologiya metodologiyasi";
+            if (current.cat === 'cognitive') catName = "Bilish jarayonlari";
+            if (current.cat === 'personality') catName = "Shaxs va Temperament";
+            if (current.cat === 'development') catName = "Yosh davrlari psixologiyasi";
+            document.getElementById('questionSourceBadge').innerText = catName;
+
+            document.getElementById('questionTextDisplay').innerText = current.q;
+
+            // Bookmark stars status
+            const bookmarkBtn = document.getElementById('bookmarkBtn');
+            if (bookmarkedQuestionIds.includes(current.id)) {
+                bookmarkBtn.className = "w-10 h-10 flex items-center justify-center rounded-2xl hover:bg-white/40 dark:hover:bg-slate-800/40 text-amber-500 transition-all active:scale-90";
+            } else {
+                bookmarkBtn.className = "w-10 h-10 flex items-center justify-center rounded-2xl hover:bg-white/40 dark:hover:bg-slate-800/40 text-slate-400 dark:text-slate-500 transition-all active:scale-90";
+            }
+
+            container.innerHTML = "";
+            explanationCard.classList.add('hidden');
+
+            const studyAns = studyResults[current.id];
+            const examAns = examAnswers[current.id];
+
+            // Shuffled options renders
+            current.options.forEach((opt, idx) => {
+                const charLabel = String.fromCharCode(65 + idx); // A, B, C, D
+                const button = document.createElement('button');
+                button.className = "w-full p-4 rounded-2xl text-left border text-sm sm:text-base font-bold transition-all flex items-center justify-between gap-3 active:scale-[0.99] glass-card hover:border-slate-400 dark:hover:border-slate-600";
+                
+                button.innerHTML = `
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-xl bg-slate-200/50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 flex items-center justify-center font-extrabold shrink-0 shadow-sm text-xs sm:text-sm border border-white/20">
+                            ${charLabel}
+                        </span>
+                        <span class="text-slate-700 dark:text-slate-200 leading-snug font-semibold">${opt}</span>
+                    </div>
+                `;
+
+                if (quizMode === 'study') {
+                    if (studyAns) {
+                        button.disabled = true;
+                        if (opt === current.answer) {
+                            button.className = "w-full p-4 rounded-2xl text-left border text-sm sm:text-base font-bold transition-all flex items-center justify-between gap-3 active:scale-[0.99] border-emerald-500 bg-emerald-500/10 text-emerald-800 dark:text-emerald-300";
+                            button.innerHTML += `<span class="w-6 h-6 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs shadow"><i class="fa-solid fa-check"></i></span>`;
+                        } else if (opt === studyAns.selectedOption) {
+                            button.className = "w-full p-4 rounded-2xl text-left border text-sm sm:text-base font-bold transition-all flex items-center justify-between gap-3 active:scale-[0.99] border-rose-500 bg-rose-500/10 text-rose-800 dark:text-rose-300";
+                            button.innerHTML += `<span class="w-6 h-6 rounded-full bg-rose-500 text-white flex items-center justify-center text-xs shadow"><i class="fa-solid fa-xmark"></i></span>`;
+                        } else {
+                            button.className = "w-full p-4 rounded-2xl text-left border text-sm sm:text-base font-bold transition-all flex items-center justify-between gap-3 active:scale-[0.99] border-slate-200/20 dark:border-slate-800/20 opacity-50";
+                        }
+                    } else {
+                        button.onclick = () => selectStudyOption(current.id, opt);
+                    }
+                } else {
+                    // Exam view styles
+                    if (examAns === opt) {
+                        button.className = "w-full p-4 rounded-2xl text-left border text-sm sm:text-base font-bold transition-all flex items-center justify-between gap-3 active:scale-[0.99] border-yellow-500 bg-yellow-500/10";
+                        button.innerHTML += `<span class="w-6 h-6 rounded-full bg-yellow-500 text-white flex items-center justify-center text-xs shadow"><i class="fa-solid fa-check-double"></i></span>`;
+                    }
+                    button.onclick = () => selectExamOption(current.id, opt);
+                }
+
+                container.appendChild(button);
+            });
+
+            if (quizMode === 'study' && studyAns) {
+                explanationCard.classList.remove('hidden');
+                document.getElementById('explanationTextDisplay').innerText = `To'g'ri javob: "${current.answer}"`;
+            }
+        }
+
+        // Render Map
+        function renderQuestionMap() {
+            const container = document.getElementById('questionsMapContainer');
+            container.innerHTML = "";
+
+            activeQuestions.forEach((q, idx) => {
+                const btn = document.createElement('button');
+                btn.className = "h-10 rounded-xl font-extrabold text-xs transition-all flex items-center justify-center active:scale-90 shadow-sm ";
+                btn.innerText = q.id;
+
+                const isCurrent = idx === currentIndex;
+                const studyAns = studyResults[q.id];
+                const examAns = examAnswers[q.id];
+
+                if (isCurrent) {
+                    btn.classList.add('ring-4', 'ring-slate-400/50', 'scale-105', 'z-10');
+                }
+
+                if (quizMode === 'study') {
+                    if (studyAns) {
+                        if (studyAns.correct) {
+                            btn.classList.add('bg-emerald-500', 'text-white', 'hover:bg-emerald-600');
+                        } else {
+                            btn.classList.add('bg-rose-500', 'text-white', 'hover:bg-rose-600');
+                        }
+                    } else {
+                        btn.classList.add('bg-white/30', 'dark:bg-slate-800/30', 'text-slate-700', 'dark:text-slate-300', 'hover:bg-white/60', 'dark:hover:bg-slate-700/60');
+                    }
+                } else {
+                    if (examAns) {
+                        btn.classList.add('bg-yellow-500', 'text-white', 'hover:bg-yellow-600');
+                    } else {
+                        btn.classList.add('bg-white/30', 'dark:bg-slate-800/30', 'text-slate-700', 'dark:text-slate-300', 'hover:bg-white/60', 'dark:hover:bg-slate-700/60');
+                    }
+                }
+
+                btn.onclick = () => {
+                    currentIndex = idx;
+                    renderQuiz();
+                    renderQuestionMap();
+                }
+
+                container.appendChild(btn);
+            });
+        }
+
+        // Selection Action Handler
+        function selectStudyOption(qId, selectedOpt) {
+            const q = rawQuestionsData.find(item => item.id === qId);
+            const isCorrect = q.answer === selectedOpt;
+            studyResults[qId] = {
+                correct: isCorrect,
+                selectedOption: selectedOpt
+            };
+
+            playQuizSound(isCorrect ? 'correct' : 'wrong');
+            saveStateToLocalStorage();
+            updateStats();
+            renderQuiz();
+            renderQuestionMap();
+        }
+
+        function selectExamOption(qId, selectedOpt) {
+            examAnswers[qId] = selectedOpt;
+            updateStats();
+            renderQuiz();
+            renderQuestionMap();
+        }
+
+        // Metrics calculations
+        function updateStats() {
+            let correct = 0;
+            let wrong = 0;
+            let totalAnswered = 0;
+
+            if (quizMode === 'study') {
+                rawQuestionsData.forEach(q => {
+                    if (studyResults[q.id]) {
+                        totalAnswered++;
+                        if (studyResults[q.id].correct) correct++;
+                        else wrong++;
+                    }
+                });
+            } else {
+                rawQuestionsData.forEach(q => {
+                    if (examAnswers[q.id]) {
+                        totalAnswered++;
+                        if (examAnswers[q.id] === q.answer) correct++;
+                        else wrong++;
+                    }
+                });
+            }
+
+            document.getElementById('correctCountText').innerText = correct;
+            document.getElementById('wrongCountText').innerText = wrong;
+            document.getElementById('answeredRatioText').innerText = `Yechildi: ${totalAnswered} / ${rawQuestionsData.length}`;
+            
+            const percent = totalAnswered > 0 ? Math.round((totalAnswered / rawQuestionsData.length) * 100) : 0;
+            document.getElementById('progressBarPercentage').innerText = `${percent}%`;
+            document.getElementById('progressBarFill').style.width = `${percent}%`;
+
+            document.getElementById('bookmarkCountText').innerText = `Yodda: ${bookmarkedQuestionIds.length}`;
+        }
+
+        function navigateToQuestion(direction) {
+            if (activeQuestions.length === 0) return;
+            currentIndex += direction;
+            if (currentIndex < 0) currentIndex = activeQuestions.length - 1;
+            if (currentIndex >= activeQuestions.length) currentIndex = 0;
+            renderQuiz();
+            renderQuestionMap();
+        }
+
+        // Toggle Favorites bookmarks
+        function toggleBookmarkActiveQuestion() {
+            if (activeQuestions.length === 0) return;
+            const current = activeQuestions[currentIndex];
+            const idxInBookmarks = bookmarkedQuestionIds.indexOf(current.id);
+
+            if (idxInBookmarks > -1) {
+                bookmarkedQuestionIds.splice(idxInBookmarks, 1);
+            } else {
+                bookmarkedQuestionIds.push(current.id);
+            }
+
+            saveStateToLocalStorage();
+            renderQuiz();
+            updateStats();
+        }
+
+        // Clears current storage state
+        function resetQuizState() {
+            studyResults = {};
+            examAnswers = {};
+            try {
+                localStorage.removeItem('psycho_study_results');
+            } catch (e) {}
+            updateStats();
+            renderQuiz();
+            renderQuestionMap();
+        }
+
+        // Finish exam prompt inside modal dialog
+        function finishExamPrompt() {
+            const answeredCount = Object.keys(examAnswers).length;
+            const confirmed = confirm(`Jami 100 ta savoldan ${answeredCount} tasiga javob berdingiz. Imtihonni topshirishni tasdiqlaysizmi?`);
+            if (confirmed) {
+                finishExam();
+            }
+        }
+
+        function finishExam() {
+            clearInterval(examTimerInterval);
+            
+            let correct = 0;
+            let wrong = 0;
+            rawQuestionsData.forEach(q => {
+                const ans = examAnswers[q.id];
+                if (ans) {
+                    if (ans === q.answer) correct++;
+                    else wrong++;
+                }
+            });
+
+            const total = rawQuestionsData.length;
+            const percent = Math.round((correct / total) * 100);
+
+            // Populate Modal values
+            document.getElementById('modalTotalAnswered').innerText = Object.keys(examAnswers).length;
+            document.getElementById('modalCorrect').innerText = correct;
+            document.getElementById('modalIncorrect').innerText = wrong;
+            document.getElementById('modalPercentText').innerText = `To'g'ri ko'rsatkich: ${percent}%`;
+            document.getElementById('modalPercentBar').style.width = `${percent}%`;
+
+            let gradingText = "";
+            if (percent >= 86) {
+                gradingText = "YUKSAK! Psixologik qonuniyatlar va jarayonlarni a'lo darajada o'rganibsiz (A'lo). Attestatsiyadan muvaffaqiyatli o'tdingiz.";
+            } else if (percent >= 71) {
+                gradingText = "YAXSHI. Savollarning katta qismiga mantiqiy to'g'ri javob berdingiz. Attestatsiya talablariga mos keldingiz.";
+            } else if (percent >= 55) {
+                gradingText = "QONIQLARLI. O'tish chegarasidan muvaffaqiyatli o'tdingiz, ammo bilimlaringizni takomillashtirish lozim.";
+            } else {
+                gradingText = "QONIQARSIZ. Afsuski yetarli natija qayd etilmadi. O'rganish rejimida xatolar ustida qaytadan mukammal ishlang.";
+            }
+            document.getElementById('modalGradeText').innerText = gradingText;
+
+            // Show results modal
+            document.getElementById('examResultModal').classList.remove('hidden');
+        }
+
+        function reviewExamAnswers() {
+            rawQuestionsData.forEach(q => {
+                const ans = examAnswers[q.id];
+                if (ans) {
+                    studyResults[q.id] = {
+                        correct: ans === q.answer,
+                        selectedOption: ans
+                    };
+                }
+            });
+            saveStateToLocalStorage();
+            document.getElementById('examResultModal').classList.add('hidden');
+            changeQuizMode('study');
+        }
+
+        function closeModalAndReset() {
+            document.getElementById('examResultModal').classList.add('hidden');
+            resetQuizState();
+            changeQuizMode('study');
+        }
+
+        // Theme management
+        function toggleTheme() {
+            const html = document.documentElement;
+            if (html.classList.contains('dark')) {
+                html.classList.remove('dark');
+                try {
+                    localStorage.setItem('theme', 'light');
+                } catch (e) {}
+            } else {
+                html.classList.add('dark');
+                try {
+                    localStorage.setItem('theme', 'dark');
+                } catch (e) {}
+            }
+            updateThemeToggleButton();
+        }
+
+        function updateThemeToggleButton() {
+            const html = document.documentElement;
+            const icon = document.getElementById('themeIcon');
+            if (html.classList.contains('dark')) {
+                icon.className = "fa-solid fa-sun";
+            } else {
+                icon.className = "fa-solid fa-moon";
+            }
+        }
+
+        // Lazy AudioContext initialization
+        let audioCtx = null;
+        function playQuizSound(type) {
+            try {
+                if (!audioCtx) {
+                    const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                    if (AudioContextClass) {
+                        audioCtx = new AudioContextClass();
+                    }
+                }
+                if (!audioCtx) return;
+
+                if (audioCtx.state === 'suspended') {
+                    audioCtx.resume();
+                }
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+
+                if (type === 'correct') {
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(587.33, audioCtx.currentTime); 
+                    osc.frequency.setValueAtTime(880.00, audioCtx.currentTime + 0.08); 
+                    gain.gain.setValueAtTime(0.08, audioCtx.currentTime);
+                    gain.gain.exponentialRampToValueAtTime(0.005, audioCtx.currentTime + 0.3);
+                    osc.start();
+                    osc.stop(audioCtx.currentTime + 0.3);
+                } else if (type === 'wrong') {
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(220.00, audioCtx.currentTime); 
+                    osc.frequency.setValueAtTime(146.83, audioCtx.currentTime + 0.1); 
+                    gain.gain.setValueAtTime(0.12, audioCtx.currentTime);
+                    gain.gain.exponentialRampToValueAtTime(0.005, audioCtx.currentTime + 0.4);
+                    osc.start();
+                    osc.stop(audioCtx.currentTime + 0.4);
+                }
+            } catch (err) {
+                // Ignore audio errors silently
+            }
+        }
+
+        // Safe initial document setup
+        try {
+            if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        } catch (e) {
+            if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                document.documentElement.classList.add('dark');
+            }
+        }
+
+        window.onload = function() {
+            updateThemeToggleButton();
+            loadStateFromLocalStorage();
+            initializeQuestions();
+            filterQuestions(); 
+        }
+    </script>
+</body>
+</html>
